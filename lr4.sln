@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialsLibrary", "..\..\..\3 курс 5 сем\ТП\ЛР4\MaterialsLibrary\MaterialsLibrary.csproj", "{14EC8BFC-1EA0-4FAA-8A37-FC3CAD276DF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaterialsApp", "..\..\..\3 курс 5 сем\ТП\ЛР4\MaterialsApp\MaterialsApp.csproj", "{929B0CA7-16C6-47C9-9F47-42CF6C351989}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{14EC8BFC-1EA0-4FAA-8A37-FC3CAD276DF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14EC8BFC-1EA0-4FAA-8A37-FC3CAD276DF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14EC8BFC-1EA0-4FAA-8A37-FC3CAD276DF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14EC8BFC-1EA0-4FAA-8A37-FC3CAD276DF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{929B0CA7-16C6-47C9-9F47-42CF6C351989}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{929B0CA7-16C6-47C9-9F47-42CF6C351989}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{929B0CA7-16C6-47C9-9F47-42CF6C351989}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{929B0CA7-16C6-47C9-9F47-42CF6C351989}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AF721F7C-CA7F-48C2-9AF4-BCC182FC6205}
+	EndGlobalSection
+EndGlobal
