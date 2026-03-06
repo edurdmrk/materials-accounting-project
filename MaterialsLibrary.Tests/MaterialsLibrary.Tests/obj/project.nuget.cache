@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "iOJAQBVARJE=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+  "dgSpecHash": "zv4cMhbpSRU=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\edurd\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",
     "C:\\Users\\edurd\\.nuget\\packages\\microsoft.codecoverage\\17.8.0\\microsoft.codecoverage.17.8.0.nupkg.sha512",
@@ -20,5 +20,17 @@
     "C:\\Users\\edurd\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
     "C:\\Users\\edurd\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512"
   ],
-  "logs": []
+  "logs": [
+    {
+      "code": "NU1104",
+      "level": "Error",
+      "message": "Не удалось найти проект \"C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj\". Убедитесь, что ссылка на проект действительна и файл проекта существует.",
+      "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+      "filePath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+      "libraryId": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
 }
