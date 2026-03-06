@@ -363,6 +363,15 @@
         "build": {
           "build/netcoreapp3.1/NUnit3TestAdapter.props": {}
         }
+      },
+      "MaterialsLibrary/1.0.0": {
+        "type": "project",
+        "compile": {
+          "bin/placeholder/MaterialsLibrary.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MaterialsLibrary.dll": {}
+        }
       }
     }
   },
@@ -935,11 +944,17 @@
         "nunit3testadapter.nuspec",
         "nunit_256.png"
       ]
+    },
+    "MaterialsLibrary/1.0.0": {
+      "type": "project",
+      "path": "../../../../../../3 курс 5 сем/ТП/ЛР4/MaterialsLibrary/MaterialsLibrary.csproj",
+      "msbuildProject": "../../../../../../3 курс 5 сем/ТП/ЛР4/MaterialsLibrary/MaterialsLibrary.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
       "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj",
+      "MaterialsLibrary >= 1.0.0",
       "Microsoft.NET.Test.Sdk >= 17.8.0",
       "NUnit >= 3.14.0",
       "NUnit.Analyzers >= 3.9.0",
@@ -980,6 +995,9 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
+            "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj": {
+              "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj"
+            },
             "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj": {
               "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj"
             }

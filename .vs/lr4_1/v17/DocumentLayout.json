@@ -3,6 +3,14 @@
   "WorkspaceRootPath": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04205\\lr6\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{C00DEEF5-CD96-8038-4DC3-0D3AF6B961DD}|MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj|c:\\users\\edurd\\desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0442\u043F\\\u043B\u04405\\lr6\\materialslibrary.tests\\materialslibrary.tests\\materialmanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C00DEEF5-CD96-8038-4DC3-0D3AF6B961DD}|MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj|solutionrelative:materialslibrary.tests\\materialslibrary.tests\\materialmanagertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C00DEEF5-CD96-8038-4DC3-0D3AF6B961DD}|MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj|c:\\users\\edurd\\desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0442\u043F\\\u043B\u04405\\lr6\\materialslibrary.tests\\materialslibrary.tests\\materialslibrary.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C00DEEF5-CD96-8038-4DC3-0D3AF6B961DD}|MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj|solutionrelative:materialslibrary.tests\\materialslibrary.tests\\materialslibrary.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{929B0CA7-16C6-47C9-9F47-42CF6C351989}|..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\MaterialsApp.csproj|c:\\users\\edurd\\desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0442\u043F\\\u043B\u04404\\materialsapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -28,11 +36,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "MaterialManagerTests.cs",
+              "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04205\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialManagerTests.cs",
+              "RelativeDocumentMoniker": "MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialManagerTests.cs",
+              "ToolTip": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04205\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialManagerTests.cs",
+              "RelativeToolTip": "MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialManagerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T11:23:10.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MaterialsLibrary.Tests.csproj",
+              "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04205\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+              "RelativeDocumentMoniker": "MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+              "ToolTip": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 6 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04205\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+              "RelativeToolTip": "MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T11:21:54.752Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "App.config",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\App.config",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\App.config",
@@ -44,7 +78,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
               "Title": "MaterialsLibrary",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\MaterialsLibrary.csproj",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\MaterialsLibrary.csproj",
@@ -55,7 +89,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "MaterialsApp.csproj",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\MaterialsApp.csproj",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\MaterialsApp.csproj",
@@ -67,20 +101,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\Program.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\Program.cs",
               "ToolTip": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\Program.cs",
               "RelativeToolTip": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsApp\\Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBcAAABVAAAAAAAAAA==",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-06T08:35:12.938Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-06T08:35:12.938Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
               "Title": "MaterialManager.cs",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\MaterialManager.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\MaterialManager.cs",
@@ -92,7 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
               "Title": "Material.cs",
               "DocumentMoniker": "C:\\Users\\edurd\\Desktop\\\u0443\u0447\u0435\u0431\u0430\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\Material.cs",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\3 \u043A\u0443\u0440\u0441 5 \u0441\u0435\u043C\\\u0422\u041F\\\u041B\u04204\\MaterialsLibrary\\Material.cs",

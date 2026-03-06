@@ -4,6 +4,22 @@
     "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj": {}
   },
   "projects": {
+    "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj": {
+      "restore": {
+        "projectUniqueName": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj",
+        "projectName": "MaterialsLibrary",
+        "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj",
+        "UsingMicrosoftNETSdk": false,
+        "frameworks": {
+          "net48": {
+            "projectReferences": {}
+          }
+        }
+      },
+      "frameworks": {
+        "net48": {}
+      }
+    },
     "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\ТП\\ЛР5\\lr6\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests\\MaterialsLibrary.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
@@ -33,6 +49,9 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
+              "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj": {
+                "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj"
+              },
               "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj": {
                 "projectPath": "C:\\Users\\edurd\\Desktop\\учеба\\3 курс 6 сем\\3 курс 5 сем\\ТП\\ЛР4\\MaterialsLibrary\\MaterialsLibrary.csproj"
               }

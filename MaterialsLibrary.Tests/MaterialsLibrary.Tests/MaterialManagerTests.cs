@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using NUnit.Framework;
 using MaterialsLibrary;
-
+// Набор модульных тестов для проверки MaterialManager
 namespace MaterialsLibrary.Tests
 {
     [TestFixture]
